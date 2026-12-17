@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-060001-B111-IdealTrapezoidTilingLegDivisibility",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d0d036deec97cde56f16f1991d055f9bbeabc3a6307a66905e79afad5d057ffb",
+      "source": {
+        "revision": "2aaf529c0efd9fc1a5524401fa3f1458f12aaf21",
+        "path": "README.md",
+        "sha256": "e15c3369e433bf13d5fee7325b40c14e312a34037fd422d225ce223f022e3cfd",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 6, Conclusion and Future Work, Conjecture 5, printed and PDF page 15. The short-base and leg convention is in Section 2.2, printed and PDF pages 3–4.",
+        "prior_credit": "Yan X Zhang proposed Conjecture 5 and supplied the construction that refutes necessity in the same version. The proof of Lemma 1 and Figure 2 yield the eighty-three-tile dissection below the threshold for the tile with sides three, five and seven."
+      },
+      "reading": {
+        "en": {
+          "statement": "Zhang’s first version conjectured the following equivalence. For every tile with side lengths $a,b,c$ satisfying the assumptions below and every ideal trapezoid with short base $x$ and equal legs of length $\\ell$, the trapezoid can be tiled by finitely many congruent copies of the tile if and only if\n$$\nx>c^2-a-b\n\\qquad\\text{and}\\qquad\n\\ell=k\\,ab\\quad\\text{for some }k\\in\\mathbb Z.\n$$\nThe second parameter $y$ in this version is the leg length $\\ell$. The inequality is over real lengths. In the fourth version, Section 2.2 defines $y$ as the long base, so its Conjecture 5 applies divisibility to $x+\\ell$. The two criteria can differ on the same trapezoid. For tile sides $(3,5,7)$ with $x=42$ and $\\ell=15$, the threshold and leg conditions hold, while the long base is $57=3\\cdot15+12$.\n\nThe first version itself contains a counterexample to necessity. For $(a,b,c)=(3,5,7)$, Lemma 1 and Figure 2 on page 4 give short base $a^2+b^2=34$, leg length $ab=15$, and long base $34+15=49=c^2$. Figure 2 labels the upper short base $DC$ and the lower long base $AB$, reversing the base labels used in the opening definition in Section 2.2. The left leg $AD$ has length $15$. Placing $E$ on $DC$ with $DE=9$ and $EC=25$ cuts the trapezoid into $ADE$, $EBC$, and $AEB$, with length multisets $(9,15,21)$, $(15,25,35)$, and $(21,35,49)$. These triangles are scaled copies of the tile by factors $3$, $5$, and $7$. Dividing each side of a scaled copy into as many equal segments as its scale factor and drawing the parallel grid gives $9$, $25$, and $49$ congruent tiles, for a total of $83$. Here the leg is a multiple of $ab$, but $x=34$ is below $c^2-a-b=41$. The same construction also violates the threshold in the fourth version.",
+          "title": "Zhang’s ideal trapezoid tiling conjecture with leg-length divisibility",
+          "value": "The formal target fixes the leg-length convention in the first version and records the full equivalence. It allows the construction in the paper to be checked as a counterexample to necessity under the exact tiling definition."
+        },
+        "zh": {
+          "statement": "Zhang 在第一版提出如下充要条件。任取边长 $a,b,c$ 满足下列假设的小三角形和短底长为 $x$、两腰长均为 $\\ell$ 的理想梯形。该梯形可以用有限块与小三角形全等的铺块铺满，当且仅当\n$$\nx>c^2-a-b\n\\qquad\\text{且}\\qquad\n\\ell=k\\,ab,\\quad k\\in\\mathbb Z.\n$$\n这一版的第二个参数 $y$ 是腰长 $\\ell$。不等式按实数长度解释。第四版第 2.2 节将 $y$ 定义为长底，因而这一版的猜想 5 要求 $x+\\ell$ 被 $ab$ 整除。这两个判据在同一个梯形上可以给出不同结果。取铺块边长 $(3,5,7)$、短底 $x=42$ 和腰长 $\\ell=15$，则短底超过门槛，腰长是 $15$ 的整数倍，而长底为 $57=3\\cdot15+12$。\n\n第一版自身给出了反驳必要性的构造。取 $(a,b,c)=(3,5,7)$。第 4 页的图 2 和引理 1 给出短底 $a^2+b^2=34$、腰长 $ab=15$、长底 $34+15=49=c^2$ 的梯形。图 2 中上方的 $DC$ 是短底，下方的 $AB$ 是长底。图中的两条底边与第 2.2 节开头定义中的标号对调。左腰 $AD$ 长为 $15$。在 $DC$ 上取点 $E$，使 $DE=9$、$EC=25$，便将梯形分成 $ADE$、$EBC$、$AEB$ 三个三角形。它们的边长多重集分别为 $(9,15,21)$、$(15,25,35)$、$(21,35,49)$，是小三角形分别放大 $3$、$5$、$7$ 倍所得。将每个放大三角形的各边按其放大倍数等分，再画平行于三边的网格线，可分别分出 $9$、$25$、$49$ 块全等铺块，合计 $83$ 块。这个梯形的腰长是 $ab$ 的整数倍，但 $x=34$ 小于门槛 $c^2-a-b=41$。按第四版读法，同一构造也违反短底门槛。",
+          "title": "张氏理想梯形铺砌猜想的腰长整除版本",
+          "value": "形式化目标采用第一版的腰长约定，保留充要条件的两个方向。可按精确的铺砌定义，核验论文中的构造是否反驳必要性。"
+        }
+      }
+    }
+  }
 }
